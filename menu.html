@@ -3,7 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Menu Kopi - Kopi Ketjil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Kopi - Kopi Daerah</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -11,14 +12,23 @@
 
     <header>
         <div class="container navbar">
-            <img src="./img/logo-sd-175-2022.png" alt="Logo Kopi Ketjil" class="logo-img">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Kopi Daerah" class="logo-img">
+                <span class="logo-text">Kopi Daerah</span>
+            </a>
+
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
             <ul class="nav-links">
                 <li><a href="index.html">Beranda</a></li>
                 <li><a href="tentang.html">Tentang</a></li>
-                <li><a href="berita.html">Berita</a></li>
+                <li><a href="menu.html">Menu Kopi</a></li>
                 <li><a href="galeri.html">Galeri</a></li>
-                <li><a href="https://gofood.co.id/en/jakarta/restaurant/kopi-ketjil-karang-tengah-bf843f2c-b881-41c9-8c1a-e36a23da2c0a">Menu Kopi</a></li>
+                <li><a href="berita.html">Berita</a></li>
             </ul>
         </div>
     </header>
@@ -32,7 +42,7 @@
                     <img src="img/menu-1.jpg" alt="">
                     <h3>Espresso</h3>
                     <p class="menu-price">Rp 18.000</p>
-                    <p>Single shot espresso dengan karakter strong & bold.</p>
+                    <p>Single shot espresso dengan karakter strong &amp; bold.</p>
                 </div>
 
                 <div class="card menu-card">
@@ -50,33 +60,71 @@
                 </div>
 
                 <div class="card menu-card">
-                    <img src="img/menu-4.jpg" alt="">
-                    <h3>Kopi Susu Ketjil</h3>
+                    <img src="img/galeri/ketjil latte.jpg" alt="">
+                    <h3>Kopi Susu</h3>
                     <p class="menu-price">Rp 24.000</p>
-                    <p>Kopi susu dengan rasa manis khas racikan Kopi Ketjil.</p>
+                    <p>Kopi susu dengan rasa manis khas racikan Kopi Daerah.</p>
                 </div>
 
                 <div class="card menu-card">
-                    <img src="img/menu-5.jpg" alt="">
+                    <img src="img/galeri/americano.jpg" alt="">
                     <h3>Americano</h3>
                     <p class="menu-price">Rp 22.000</p>
                     <p>Espresso dengan tambahan air panas, rasa clean dan ringan.</p>
                 </div>
 
                 <div class="card menu-card">
-                    <img src="img/menu-6.jpg" alt="">
-                    <h3>Mocha</h3>
+                    <img src="img/galeri/rempah latte.jpg" alt="">
+                    <h3>Kopi Rempah Latte</h3>
                     <p class="menu-price">Rp 32.000</p>
                     <p>Kombinasi espresso, cokelat, dan susu untuk pecinta manis.</p>
                 </div>
+
+                <div class="card menu-card">
+                    <img src="img/galeri/iced kopi susu jelly.jpg" alt="">
+                    <h3>Iced Kopi Susu Jelly</h3>
+                    <p class="menu-price">Rp 26.000</p>
+                    <p>Kopi susu dingin dengan topping jelly yang kenyal.</p>
+                </div>
+
+                <div class="card menu-card">
+                    <img src="img/galeri/luwak syphon.jpg" alt="">
+                    <h3>Luwak Syphon</h3>
+                    <p class="menu-price">Rp 27.000</p>
+                    <p>karakter rasa kopi luwak secara menyeluruh, menghasilkan rasa yang pekat namun bersih.</p>
+                </div>
             </div>
         </section>
+
     </main>
 
     <footer>
-        © 2025 Kopi Ketjil Indonesia
+        © 2025 Kopi Daerah Indonesia
     </footer>
 
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.burger-menu');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (!burger || !navLinks) return;
+
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+                document.body.classList.toggle('nav-open');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    burger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                    document.body.classList.remove('nav-open');
+                });
+            });
+        });
+
+    </script>
 </body>
 
 </html>

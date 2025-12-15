@@ -3,7 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Kopi Ketjil - Beranda</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Daerah - Beranda</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -12,53 +13,163 @@
     <!-- NAVBAR -->
     <header>
         <div class="container navbar">
-            <img src="./img/logo-sd-175-2022.png" alt="Logo Kopi Ketjil" class="logo-img">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Kopi Daerah" class="logo-img">
+                <span class="logo-text">Kopi Daerah</span>
+            </a>
+
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
             <ul class="nav-links">
                 <li><a href="index.html">Beranda</a></li>
                 <li><a href="tentang.html">Tentang</a></li>
-                <li><a href="berita.html">Berita</a></li>
+                <li><a href="menu.html">Menu Kopi</a></li>
                 <li><a href="galeri.html">Galeri</a></li>
-                <li><a href="https://gofood.co.id/en/jakarta/restaurant/kopi-ketjil-karang-tengah-bf843f2c-b881-41c9-8c1a-e36a23da2c0a">Menu Kopi</a></li>
+                <li><a href="berita.html">Berita</a></li>
             </ul>
         </div>
     </header>
 
-    <!-- HERO -->
-    <section class="hero">
-        <div class="hero-text">
-            <h1>Menyeduh Cerita dari Biji Lokal</h1>
-            <p>Kopi Ketjil menghadirkan cita rasa kopi Indonesia yang jujur, hangat, dan membumi.</p>
-            <a href="https://gofood.co.id/en/jakarta/restaurant/kopi-ketjil-karang-tengah-bf843f2c-b881-41c9-8c1a-e36a23da2c0a" class="btn">Lihat Menu</a>
-        </div>
-    </section>
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="hero-tagline">Kopi Lokal, Rasa Maksimal</p>
+                <h1>Menyeduh Cerita dari Biji Nusantara</h1>
+                <p>Kopi Daerah menghadirkan pengalaman ngopi hangat, dekat dengan petani, dan ramah penikmat kopi.</p>
+                <a href="menu.html" class="btn">Lihat Menu</a>
+            </div>
+        </section>
 
-    <!-- FITUR -->
-    <section>
-        <h2 class="section-title">Kenapa Pilih Kopi Ketjil?</h2>
-        <div class="container grid-3">
-            <div class="card">
-                <img src="./img/bg.jpg">
-                <h3>🌿 Biji Lokal</h3>
-                <p>Kami bekerja dengan petani kopi Indonesia untuk kualitas terbaik.</p>
-            </div>
-            <div class="card">
-                <img src="./img/Coffee Beam.png">
-                <h3>🍶 Sangrai Modern</h3>
-                <p>Roasting presisi untuk hasil yang konsisten dan nikmat.</p>
-            </div>
-            <div class="card">
-                <img src="./img/menu-3.jpg">
-                <h3>☕ Racikan Barista</h3>
-                <p>Setiap cangkir dibuat penuh kehangatan.</p>
-            </div>
-        </div>
-    </section>
+        <!-- TENTANG SINGKAT -->
+        <section class="about-section">
+            <div class="container about-wrapper">
 
+                <div class="about-image-container">
+                    <img src="img/carousel-2.jpg" alt="Tentang Kopi Daerah" class="about-img">
+                </div>
+
+                <div class="about-text">
+                    <h2 class="section-title-left">Tentang Kopi Daerah</h2>
+                    <p>
+                        Dimulai dari kedai kecil di sudut kota, Kopi Daerah tumbuh dengan satu mimpi sederhana:
+                        menghadirkan kopi Indonesia berkualitas yang tetap terjangkau dan bersahabat.
+                    </p>
+                    <p>
+                        Kami bekerja langsung dengan petani, mengolah, menyangrai hingga menyajikan kopi
+                        di setiap cangkir yang kamu nikmati.
+                    </p>
+                    <a href="tentang.html" class="btn btn-ghost">Kenali Kami Lebih Dekat</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FITUR -->
+        <section>
+            <h2 class="section-title">Kenapa Pilih Kopi Daerah?</h2>
+            <div class="container grid-3">
+                <div class="card">
+                    <img src="img/Coffee Beam.png" alt="Biji Kopi Lokal">
+                    <h3>Biji Lokal Terpilih</h3>
+                    <p>Kami memilih biji kopi merah langsung dari petani Indonesia di berbagai daerah.</p>
+                </div>
+                <div class="card">
+                    <img src="img/roasting-coffee.jpg" alt="Roasting Kopi">
+                    <h3>Sangrai Presisi</h3>
+                    <p>Roastery sendiri di Jogja dengan profil sangrai yang disesuaikan tiap origin.</p>
+                </div>
+                <div class="card">
+                    <img src="img/menu-3.jpg" alt="Racikan Barista">
+                    <h3>Racikan Barista Handal</h3>
+                    <p>Setiap cangkir diseduh dengan teknik yang tepat dan hati yang hangat.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU FAVORIT -->
+        <section class="section-alt">
+            <div class="container">
+                <h2 class="section-title">Menu Favorit Pengunjung</h2>
+
+                <div class="menu-grid">
+                    <div class="card menu-card">
+                        <img src="img/galeri/ketjil latte.jpg" alt="Kopi Susu">
+                        <h3>Kopi Susu</h3>
+                        <p class="menu-price">Rp 24.000</p>
+                        <p>Signature drink dengan campuran kopi, susu, dan manis yang seimbang.</p>
+                    </div>
+                    <div class="card menu-card">
+                        <img src="img/menu-2.jpg" alt="Caffè Latte">
+                        <h3>Caffè Latte</h3>
+                        <p class="menu-price">Rp 28.000</p>
+                        <p>Espresso dengan susu creamy, cocok untuk kamu yang suka lembut.</p>
+                    </div>
+                    <div class="card menu-card">
+                        <img src="img/galeri/americano.jpg" alt="Americano">
+                        <h3>Americano</h3>
+                        <p class="menu-price">Rp 22.000</p>
+                        <p>Seduhan ringan untuk menemani kerja atau ngobrol santai.</p>
+                    </div>
+                </div>
+
+                <div class="center">
+                    <a href="menu.html" class="btn">Lihat Semua Menu</a>
+                </div>
+            </div>
+        </section>
+
+        
     <footer>
-        © 2025 Kopi Ketjil Indonesia
+        © 2025 Kopi Daerah Indonesia
     </footer>
 
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.burger-menu');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (!burger || !navLinks) return;
+
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+                document.body.classList.toggle('nav-open');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    burger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                    document.body.classList.remove('nav-open');
+                });
+            });
+        });
+
+        const currentURL = window.location.href;
+        const pageTitle = document.title;
+
+        const shareToggle = document.getElementById('shareToggle');
+        const shareOptions = document.querySelector('.share-options');
+
+        shareToggle.addEventListener('click', () => {
+            shareOptions.classList.toggle('active');
+        });
+
+        function shareToWhatsApp() {
+            window.open(`https://wa.me/?text=${encodeURIComponent("Kopi Daerah Roastery & Coffee Bar" + " - " + "https://www.google.com/maps?q=Green%20Lake%20City%20Rukan%20Sentra%20Niaga%2C%20Jakarta%20Barat&hl=id&z=17&output=embed")}`, "_blank");
+        }
+
+        function copyLink() {
+            navigator.clipboard.writeText(currentURL);
+            alert("Tautan disalin!");
+        }
+
+    </script>
 </body>
 
 </html>
